@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Бухгалтерские услуги в Ярославле — для ИП, ООО и физлиц</title>
+  <meta name="description" content="Бухгалтерские услуги рядом с налоговой: отчётность, ведение ИП и ООО, декларации 3-НДФЛ. Ярославль, ул. 1905 года, 6. Работаем и удалённо.">
+  <meta name="theme-color" content="#071d4f">
+  <meta property="og:title" content="Бухгалтерские услуги в Ярославле — для ИП, ООО и физлиц">
+  <meta property="og:description" content="Бухгалтерские услуги рядом с налоговой: отчётность, ведение ИП и ООО, декларации 3-НДФЛ. Ярославль, ул. 1905 года, 6. Работаем и удалённо.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/logo-180.png">
+  <link rel="preload" href="fonts/geologica-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "AccountingService", "name": "Бухгалтерские услуги в Ярославле", "telephone": "+79019972047", "address": {"@type": "PostalAddress", "addressCountry": "RU", "addressLocality": "Ярославль", "streetAddress": "ул. 1905 года, д. 6, 1 этаж"}, "geo": {"@type": "GeoCoordinates", "latitude": 57.71358, "longitude": 39.775865}}</script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/logo.svg" width="40" height="40" alt=""><span>Бухгалтер<br><small>в Ярославле</small></span></a>
+    <nav class="nav" id="nav" aria-label="Основное меню">
+      <a href="uslugi.html">Услуги</a>
+      <a href="obsluzhivanie.html">Обслуживание ООО и ИП</a>
+      <a href="3-ndfl.html">Декларация 3-НДФЛ</a>
+      <a href="kontakty.html">Контакты</a>
+    </nav>
+    <a class="header-phone" href="tel:+79019972047">8 901 997-20-47</a>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="#fff" stroke-width="2"/></svg></button>
+  </div>
+</header>
+<main id="main">
+<section class="hero dark">
+  <div class="wrap">
+    <div class="hero-text">
+      <h1>Бухгалтерские услуги</h1>
+      <p><strong>Рядом с налоговой: 5 минут, и вы у нас в офисе!</strong></p>
+      <p class="remote">Также работаем удалённо, без посещения налоговой!</p>
+    </div>
+    <img class="hero-photo" src="img/calculator.jpg" width="876" height="876" alt="Бухгалтер считает на калькуляторе">
+    <div class="call">
+      <a href="tel:+79019972047">8 901 997-20-47</a>
+      <p>Звоните, и мы ответим на все ваши вопросы!</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>С чем поможем</h2>
+    <ul class="ways">
+      <li><a href="uslugi.html"><b>Разовые услуги</b><span>Регистрация и закрытие ИП, патент, декларации, отчётность, сверка с ФНС</span><i>от 200 ₽</i></a></li>
+      <li><a href="obsluzhivanie.html"><b>Обслуживание ООО и ИП</b><span>Учёт, налоги, платежки и отчётность каждый месяц, с работниками и без</span><i>от 3 000 ₽ в месяц</i></a></li>
+      <li><a href="3-ndfl.html"><b>Декларация 3-НДФЛ</b><span>Покупка и продажа жилья, лечение, учёба, продажа автомобиля</span><i>от 300 ₽</i></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section calc" id="raschet">
+  <div class="wrap">
+    <h2>Посчитайте обслуживание в месяц</h2>
+    <form id="calc" class="calc-grid">
+      <div>
+        <fieldset>
+          <legend>Кто вы</legend>
+          <div class="choice">
+            <label><input type="radio" name="type" value="ip" checked><span>ИП</span></label>
+            <label><input type="radio" name="type" value="ooo"><span>ООО</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Система налогообложения</legend>
+          <div class="choice">
+            <label id="patent"><input type="radio" name="tax" value="patent"><span>Патент</span></label>
+            <label><input type="radio" name="tax" value="usn6" checked><span>УСН 6%</span></label>
+            <label><input type="radio" name="tax" value="usn15"><span>УСН 15%</span></label>
+            <label><input type="radio" name="tax" value="osno"><span>ОСНО</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Сколько работников</legend>
+          <div class="stepper">
+            <button type="button" data-step="-1" aria-label="Убрать работника">−</button>
+            <output aria-live="polite">0</output>
+            <button type="button" data-step="1" aria-label="Добавить работника">+</button>
+          </div>
+        </fieldset>
+      </div>
+      <div class="result">
+        <dl>
+          <div><dt>Ведение учёта</dt><dd id="base">4 000 ₽</dd></div>
+          <div><dt id="staff-label">Без работников</dt><dd id="extra">0 ₽</dd></div>
+        </dl>
+        <p class="total" aria-live="polite"><span id="sum">4 000 ₽</span> <small>в месяц</small></p>
+        <a class="btn" href="tel:+79019972047">Позвонить 8 901 997-20-47</a>
+        <a class="what" id="what" href="obsluzhivanie.html#ip">Что входит в обслуживание</a>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="thumbs">
+  <div class="wrap">
+    <h2>Звоните, и мы ответим на все ваши вопросы!</h2>
+    <a class="btn" href="tel:+79019972047">Позвонить 8 901 997-20-47</a>
+  </div>
+  <img src="img/thumbs.jpg" width="1920" height="544" alt="" loading="lazy">
+</section>
+</main>
+<footer class="footer dark">
+  <div class="wrap">
+    <p>Бухгалтерские услуги для ИП, ООО и физических лиц</p>
+    <p><a href="kontakty.html">Ярославль, ул. 1905 года, д. 6, 1 этаж</a></p>
+    <p><a href="tel:+79019972047">8 901 997-20-47</a></p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
